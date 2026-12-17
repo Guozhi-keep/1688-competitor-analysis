@@ -1,9 +1,10 @@
 {
   "name": "1688-competitor-analysis",
-  "version": "1.0.0",
-  "description": "1688 电商竞品分析 Skill：通过本地 ego (lite) 浏览器采集商品数据并自动量化分析生成竞品报告",
+  "version": "2.0.0",
+  "description": "1688 电商竞品分析 Skill（四段式流水线：列表虚拟滚动采集 + 详情分层抽样 + 可配置清洗统计合并）",
   "scripts": {
-    "fetch": "node scripts/fetch_1688.js"
+    "collect": "node scripts/collect3.js",
+    "sample": "node scripts/detail_sample.js"
   },
   "dependencies": {
     "playwright": "^1.50.0"
